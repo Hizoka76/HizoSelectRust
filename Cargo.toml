@@ -1,0 +1,14 @@
+[package]
+name = "hizoselect"
+version = "3.2.2"
+edition = "2021"
+authors = ["Terence Belléguic <hizo@free.fr>"]
+description = "Fully customizable proposal lists creator with a wide choice of answers"
+license = "GPL-3.0"
+
+[[bin]]
+name = "hizoselect"
+path = "src/main.rs"
+
+[dependencies]
+libc = "0.2"
